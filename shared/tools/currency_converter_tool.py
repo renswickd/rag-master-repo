@@ -11,7 +11,7 @@ exchangerate_api_key = os.getenv("EXCHANGERATE_API_KEY")
 def _currency_convert(amount: float, from_currency: str, to_currency: str) -> str:
     try:
         resp = requests.get(
-            "https://api.exchangerate.host/convert",
+            "https://allratestoday.com/api/compat/exchangerate-host/convert",
             params={"from": from_currency.upper(), "to": to_currency.upper(), "amount": amount},
             timeout=15,
         )
